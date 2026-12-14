@@ -7,6 +7,7 @@ namespace Lab1
             bool answer = false;
 
             // code here
+            answer = d > 0;
 
             // end
 
@@ -17,6 +18,7 @@ namespace Lab1
             bool answer = false;
 
             // code here
+            answer = n % 2 == 0;
 
             // end
 
@@ -27,6 +29,7 @@ namespace Lab1
             int answer = 0;
 
             // code here
+            answer = a >= b ? a : b;
 
             // end
 
@@ -37,6 +40,7 @@ namespace Lab1
             double answer = 0;
 
             // code here
+            answer = Math.Abs(d) <= Math.Abs(f) ? d : f;
 
             // end
 
@@ -47,6 +51,7 @@ namespace Lab1
             double answer = 0;
 
             // code here
+            answer = Math.Abs(x) > 1 ? 1 : x;
 
             // end
 
@@ -57,6 +62,7 @@ namespace Lab1
             bool answer = false;
 
             // code here
+            answer = Math.Abs(x * x + y * y - r * r) <= 0.0001;
 
             // end
 
@@ -68,6 +74,12 @@ namespace Lab1
             bool answer = false;
 
             // code here
+            long s = (long)n * n;
+            if (s - n > 2L * n)
+            {
+                if (n % 2 == 0)
+                    answer = true;
+            }
 
             // end
 
@@ -78,6 +90,7 @@ namespace Lab1
             bool answer = false;
 
             // code here
+            answer = L <= 30 && (long)T + M >= 5 && M % 2 == 0;
 
             // end
 
